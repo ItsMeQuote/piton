@@ -160,4 +160,4 @@
 
 Проект распространяется под лицензией GNU General Public License v3.0.
 
-Подробности находятся в файле [LICENSE.txt](LICENSE.txt).
+Подробности находятся в файле [LICENSE](LICENSE).
